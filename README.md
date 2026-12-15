@@ -20,3 +20,4 @@ Python · JavaScript · Frappe · ERPNext · SQL · Vue.js · PHP · Laravel
 ## Currently
 
 Working on admission CRM and university ERP systems for educational institutions.
+These systems are built with ERPNext and Frappe, covering admissions, fee management, and student records.
