@@ -1,16 +1,19 @@
-## Hi there 👋
+# Abdullah Arshad
 
-<!--
-**rajaabdullaharshad/rajaabdullaharshad** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**Chief Operating Officer at [NexTash](https://nextash.com/team/HR-EMP-00002)** · Lahore, Pakistan
 
-Here are some ideas to get you started:
+I lead operations, administration, and delivery at NexTash, where I have been since the company started in March 2022. With a background in software engineering, I have handled development, HR, and operations together — and I build ERPNext and Frappe-based systems that turn manual processes into reliable, measurable workflows.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## What I work on
+- **Admission CRM & student admission portals** for educational institutions
+- **University ERP** — accounts, fee management, and student records in one system
+- **ERPNext & Frappe** implementation, custom apps, workflows, reports, and print formats
+- **Business process automation** — operations, HR, and administration workflows
+- Server management and deployment for Frappe/ERPNext sites
+
+## Tech
+Python · JavaScript · Frappe · ERPNext · SQL · Vue.js · PHP · Laravel
+
+## Connect
+- LinkedIn: https://www.linkedin.com/in/raja-abdullah-arshad/
+- NexTash profile: https://nextash.com/team/HR-EMP-00002
