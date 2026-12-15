@@ -17,3 +17,6 @@ Python · JavaScript · Frappe · ERPNext · SQL · Vue.js · PHP · Laravel
 ## Connect
 - LinkedIn: https://www.linkedin.com/in/raja-abdullah-arshad/
 - NexTash profile: https://nextash.com/team/HR-EMP-00002
+## Currently
+
+Working on admission CRM and university ERP systems for educational institutions.
